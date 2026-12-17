@@ -1,0 +1,23 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "A fast, responsive, zero-dependency website built for **Northern City Football Club** (`northerncityfc.com.au`), based at **Dryandra Reserve** in **Mirrabooka, Perth, Western Australia (6061)**.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ummahconnects/northerncityfc.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ummahconnects/northerncityfc/issues"
+  },
+  "homepage": "https://github.com/Ummahconnects/northerncityfc#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}

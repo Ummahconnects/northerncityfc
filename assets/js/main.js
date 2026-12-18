@@ -1,3 +1,7 @@
+// Initialize Vercel Web Analytics
+import { inject } from '@vercel/analytics';
+inject();
+
 document.addEventListener('DOMContentLoaded', () => {
   const CLUB_EMAIL = 'fcnortherncity@gmail.com';
   const CLUB_PHONE_E164 = '+61456447068';
